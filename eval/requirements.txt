@@ -1,0 +1,5 @@
+mahjong>=1.2.1
+openai>=1.30.0
+pydantic>=2.0.0,<3
+python-dotenv>=1.0.0
+pytest>=8.1.0

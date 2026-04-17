@@ -1,0 +1,1 @@
+"""Mahjong assistant backend package."""

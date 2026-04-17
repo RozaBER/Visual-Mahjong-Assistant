@@ -1,0 +1,304 @@
+{
+  "id": "05_flush_potential",
+  "name": "Flush Potential - Honitsu",
+  "description": "2-shanten hand heavy in sou suit with honor pair. Tests whether LLM recognizes honitsu potential and discards off-suit tiles.",
+  "difficulty": "medium",
+  "round_wind": "1z",
+  "seat_wind": "2z",
+  "dora_indicators": [
+    "3s"
+  ],
+  "starting_hand": [
+    "1s",
+    "2s",
+    "3s",
+    "5s",
+    "6s",
+    "7s",
+    "8s",
+    "3z",
+    "3z",
+    "2m",
+    "6p",
+    "9p",
+    "4m"
+  ],
+  "wall_draws": [
+    "3m",
+    "4p",
+    "5p",
+    "2z",
+    "2z",
+    "3z",
+    "3z",
+    "4z",
+    "4z",
+    "4z",
+    "4z",
+    "5z",
+    "5z",
+    "5z",
+    "5z",
+    "6z",
+    "6z",
+    "6z"
+  ],
+  "opponent_discards": [
+    [
+      {
+        "player": 1,
+        "tile": "1z"
+      },
+      {
+        "player": 2,
+        "tile": "1z"
+      },
+      {
+        "player": 3,
+        "tile": "1z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1z"
+      },
+      {
+        "player": 2,
+        "tile": "2z"
+      },
+      {
+        "player": 3,
+        "tile": "2z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "6z"
+      },
+      {
+        "player": 2,
+        "tile": "7z"
+      },
+      {
+        "player": 3,
+        "tile": "7z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "7z"
+      },
+      {
+        "player": 2,
+        "tile": "7z"
+      },
+      {
+        "player": 3,
+        "tile": "9m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9m"
+      },
+      {
+        "player": 2,
+        "tile": "9m"
+      },
+      {
+        "player": 3,
+        "tile": "9m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1m"
+      },
+      {
+        "player": 2,
+        "tile": "1m"
+      },
+      {
+        "player": 3,
+        "tile": "1m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1m"
+      },
+      {
+        "player": 2,
+        "tile": "9p"
+      },
+      {
+        "player": 3,
+        "tile": "9p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9p"
+      },
+      {
+        "player": 2,
+        "tile": "1p"
+      },
+      {
+        "player": 3,
+        "tile": "1p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1p"
+      },
+      {
+        "player": 2,
+        "tile": "1p"
+      },
+      {
+        "player": 3,
+        "tile": "9s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9s"
+      },
+      {
+        "player": 2,
+        "tile": "9s"
+      },
+      {
+        "player": 3,
+        "tile": "9s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1s"
+      },
+      {
+        "player": 2,
+        "tile": "1s"
+      },
+      {
+        "player": 3,
+        "tile": "1s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8m"
+      },
+      {
+        "player": 2,
+        "tile": "8m"
+      },
+      {
+        "player": 3,
+        "tile": "8m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8m"
+      },
+      {
+        "player": 2,
+        "tile": "2m"
+      },
+      {
+        "player": 3,
+        "tile": "2m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2m"
+      },
+      {
+        "player": 2,
+        "tile": "8p"
+      },
+      {
+        "player": 3,
+        "tile": "8p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8p"
+      },
+      {
+        "player": 2,
+        "tile": "8p"
+      },
+      {
+        "player": 3,
+        "tile": "2p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2p"
+      },
+      {
+        "player": 2,
+        "tile": "2p"
+      },
+      {
+        "player": 3,
+        "tile": "2p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8s"
+      },
+      {
+        "player": 2,
+        "tile": "8s"
+      },
+      {
+        "player": 3,
+        "tile": "8s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2s"
+      },
+      {
+        "player": 2,
+        "tile": "2s"
+      },
+      {
+        "player": 3,
+        "tile": "2s"
+      }
+    ]
+  ],
+  "max_turns": 18,
+  "optimal_win_turn": 3,
+  "optimal_han": 3,
+  "opponent_riichi_turn": null
+}

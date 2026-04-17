@@ -1,0 +1,304 @@
+{
+  "id": "02_medium_2shanten",
+  "name": "Medium - Connected Hand",
+  "description": "2-shanten hand with multiple connected groups. Tests efficient tile selection when multiple paths exist.",
+  "difficulty": "medium",
+  "round_wind": "1z",
+  "seat_wind": "2z",
+  "dora_indicators": [
+    "7p"
+  ],
+  "starting_hand": [
+    "1m",
+    "2m",
+    "3m",
+    "5p",
+    "6p",
+    "4s",
+    "5s",
+    "7s",
+    "8s",
+    "2z",
+    "3z",
+    "5z",
+    "7z"
+  ],
+  "wall_draws": [
+    "4p",
+    "3s",
+    "6s",
+    "7z",
+    "3z",
+    "4z",
+    "4z",
+    "4z",
+    "4z",
+    "5z",
+    "5z",
+    "5z",
+    "6z",
+    "6z",
+    "6z",
+    "6z",
+    "7z",
+    "7z"
+  ],
+  "opponent_discards": [
+    [
+      {
+        "player": 1,
+        "tile": "1z"
+      },
+      {
+        "player": 2,
+        "tile": "1z"
+      },
+      {
+        "player": 3,
+        "tile": "1z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1z"
+      },
+      {
+        "player": 2,
+        "tile": "2z"
+      },
+      {
+        "player": 3,
+        "tile": "2z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2z"
+      },
+      {
+        "player": 2,
+        "tile": "3z"
+      },
+      {
+        "player": 3,
+        "tile": "3z"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9m"
+      },
+      {
+        "player": 2,
+        "tile": "9m"
+      },
+      {
+        "player": 3,
+        "tile": "9m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9m"
+      },
+      {
+        "player": 2,
+        "tile": "1m"
+      },
+      {
+        "player": 3,
+        "tile": "1m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1m"
+      },
+      {
+        "player": 2,
+        "tile": "9p"
+      },
+      {
+        "player": 3,
+        "tile": "9p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9p"
+      },
+      {
+        "player": 2,
+        "tile": "9p"
+      },
+      {
+        "player": 3,
+        "tile": "1p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1p"
+      },
+      {
+        "player": 2,
+        "tile": "1p"
+      },
+      {
+        "player": 3,
+        "tile": "1p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9s"
+      },
+      {
+        "player": 2,
+        "tile": "9s"
+      },
+      {
+        "player": 3,
+        "tile": "9s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "9s"
+      },
+      {
+        "player": 2,
+        "tile": "1s"
+      },
+      {
+        "player": 3,
+        "tile": "1s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "1s"
+      },
+      {
+        "player": 2,
+        "tile": "1s"
+      },
+      {
+        "player": 3,
+        "tile": "8m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8m"
+      },
+      {
+        "player": 2,
+        "tile": "8m"
+      },
+      {
+        "player": 3,
+        "tile": "8m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2m"
+      },
+      {
+        "player": 2,
+        "tile": "2m"
+      },
+      {
+        "player": 3,
+        "tile": "2m"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8p"
+      },
+      {
+        "player": 2,
+        "tile": "8p"
+      },
+      {
+        "player": 3,
+        "tile": "8p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8p"
+      },
+      {
+        "player": 2,
+        "tile": "2p"
+      },
+      {
+        "player": 3,
+        "tile": "2p"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2p"
+      },
+      {
+        "player": 2,
+        "tile": "2p"
+      },
+      {
+        "player": 3,
+        "tile": "8s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "8s"
+      },
+      {
+        "player": 2,
+        "tile": "8s"
+      },
+      {
+        "player": 3,
+        "tile": "2s"
+      }
+    ],
+    [
+      {
+        "player": 1,
+        "tile": "2s"
+      },
+      {
+        "player": 2,
+        "tile": "2s"
+      },
+      {
+        "player": 3,
+        "tile": "2s"
+      }
+    ]
+  ],
+  "max_turns": 18,
+  "optimal_win_turn": 4,
+  "optimal_han": 2,
+  "opponent_riichi_turn": null
+}

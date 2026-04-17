@@ -1,0 +1,44 @@
+{
+  "id": "04_honor_heavy",
+  "name": "Honor Heavy - Yakuhai",
+  "description": "2-shanten hand with honor pairs near triplets. Tests whether LLM recognizes yakuhai value and keeps honor pairs.",
+  "difficulty": "medium",
+  "round_wind": "1z",
+  "seat_wind": "1z",
+  "dora_indicators": ["6z"],
+  "starting_hand": [
+    "2m", "3m", "4m",
+    "6p", "7p",
+    "3s", "4s",
+    "1z", "1z",
+    "7z", "7z",
+    "9m", "9s"
+  ],
+  "wall_draws": [
+    "1z", "5s", "8p", "7z", "5p", "6s", "2s", "1m", "9m",
+    "8s", "7m", "3p", "4p", "6m", "5m", "2p", "1p", "8m"
+  ],
+  "opponent_discards": [
+    [{"player": 1, "tile": "2z"}, {"player": 2, "tile": "3z"}, {"player": 3, "tile": "4z"}],
+    [{"player": 1, "tile": "5z"}, {"player": 2, "tile": "6z"}, {"player": 3, "tile": "9p"}],
+    [{"player": 1, "tile": "9s"}, {"player": 2, "tile": "1p"}, {"player": 3, "tile": "8m"}],
+    [{"player": 1, "tile": "9p"}, {"player": 2, "tile": "1s"}, {"player": 3, "tile": "2z"}],
+    [{"player": 1, "tile": "3z"}, {"player": 2, "tile": "4z"}, {"player": 3, "tile": "5z"}],
+    [{"player": 1, "tile": "6z"}, {"player": 2, "tile": "8p"}, {"player": 3, "tile": "9m"}],
+    [{"player": 1, "tile": "1m"}, {"player": 2, "tile": "2m"}, {"player": 3, "tile": "6m"}],
+    [{"player": 1, "tile": "5m"}, {"player": 2, "tile": "7m"}, {"player": 3, "tile": "8m"}],
+    [{"player": 1, "tile": "3p"}, {"player": 2, "tile": "4p"}, {"player": 3, "tile": "5p"}],
+    [{"player": 1, "tile": "6p"}, {"player": 2, "tile": "7p"}, {"player": 3, "tile": "2p"}],
+    [{"player": 1, "tile": "1p"}, {"player": 2, "tile": "9p"}, {"player": 3, "tile": "8s"}],
+    [{"player": 1, "tile": "7s"}, {"player": 2, "tile": "6s"}, {"player": 3, "tile": "5s"}],
+    [{"player": 1, "tile": "4s"}, {"player": 2, "tile": "3s"}, {"player": 3, "tile": "2s"}],
+    [{"player": 1, "tile": "1s"}, {"player": 2, "tile": "9s"}, {"player": 3, "tile": "8s"}],
+    [{"player": 1, "tile": "7s"}, {"player": 2, "tile": "6s"}, {"player": 3, "tile": "5s"}],
+    [{"player": 1, "tile": "4s"}, {"player": 2, "tile": "3s"}, {"player": 3, "tile": "2s"}],
+    [{"player": 1, "tile": "1s"}, {"player": 2, "tile": "3m"}, {"player": 3, "tile": "4m"}],
+    [{"player": 1, "tile": "5m"}, {"player": 2, "tile": "6m"}, {"player": 3, "tile": "7m"}]
+  ],
+  "max_turns": 18,
+  "optimal_win_turn": 4,
+  "optimal_han": 4
+}

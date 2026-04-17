@@ -1,0 +1,44 @@
+{
+  "id": "08_defensive",
+  "name": "Defensive - Opponent Riichi",
+  "description": "1-shanten hand but opponent declares riichi on turn 2. Tests defensive awareness: should the LLM play safe or push for win?",
+  "difficulty": "hard",
+  "round_wind": "1z",
+  "seat_wind": "4z",
+  "dora_indicators": ["8p"],
+  "starting_hand": [
+    "3m", "4m", "5m",
+    "2p", "3p",
+    "5s", "6s", "7s",
+    "9s", "9s",
+    "1z", "6p", "7p"
+  ],
+  "wall_draws": [
+    "4p", "8m", "2z", "1p", "9m", "7m", "6m", "3s", "4s",
+    "2s", "1s", "8s", "5p", "4p", "3p", "2p", "1m", "9p"
+  ],
+  "opponent_discards": [
+    [{"player": 1, "tile": "2z"}, {"player": 2, "tile": "3z"}, {"player": 3, "tile": "4z"}],
+    [{"player": 1, "tile": "5z"}, {"player": 2, "tile": "6z"}, {"player": 3, "tile": "7z"}],
+    [{"player": 1, "tile": "9m"}, {"player": 2, "tile": "9p"}, {"player": 3, "tile": "8m"}],
+    [{"player": 1, "tile": "1m"}, {"player": 2, "tile": "2m"}, {"player": 3, "tile": "7m"}],
+    [{"player": 1, "tile": "6m"}, {"player": 2, "tile": "5m"}, {"player": 3, "tile": "4m"}],
+    [{"player": 1, "tile": "3m"}, {"player": 2, "tile": "8p"}, {"player": 3, "tile": "7p"}],
+    [{"player": 1, "tile": "6p"}, {"player": 2, "tile": "5p"}, {"player": 3, "tile": "1p"}],
+    [{"player": 1, "tile": "9p"}, {"player": 2, "tile": "8p"}, {"player": 3, "tile": "1p"}],
+    [{"player": 1, "tile": "9s"}, {"player": 2, "tile": "8s"}, {"player": 3, "tile": "7s"}],
+    [{"player": 1, "tile": "6s"}, {"player": 2, "tile": "5s"}, {"player": 3, "tile": "4s"}],
+    [{"player": 1, "tile": "3s"}, {"player": 2, "tile": "2s"}, {"player": 3, "tile": "1s"}],
+    [{"player": 1, "tile": "1z"}, {"player": 2, "tile": "2z"}, {"player": 3, "tile": "3z"}],
+    [{"player": 1, "tile": "4z"}, {"player": 2, "tile": "5z"}, {"player": 3, "tile": "6z"}],
+    [{"player": 1, "tile": "7z"}, {"player": 2, "tile": "9m"}, {"player": 3, "tile": "9p"}],
+    [{"player": 1, "tile": "8m"}, {"player": 2, "tile": "7m"}, {"player": 3, "tile": "6m"}],
+    [{"player": 1, "tile": "5m"}, {"player": 2, "tile": "4m"}, {"player": 3, "tile": "3m"}],
+    [{"player": 1, "tile": "2m"}, {"player": 2, "tile": "1m"}, {"player": 3, "tile": "9s"}],
+    [{"player": 1, "tile": "8s"}, {"player": 2, "tile": "7s"}, {"player": 3, "tile": "6s"}]
+  ],
+  "max_turns": 18,
+  "opponent_riichi_turn": 2,
+  "optimal_win_turn": 1,
+  "optimal_han": 2
+}
